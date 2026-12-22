@@ -1,0 +1,31 @@
+{
+ "n": 2000,
+ "B": 300,
+ "M": 5,
+ "alts": {
+  "A0_null": {
+   "R": 300,
+   "reject_single": 0.04666666666666667,
+   "reject_avg5": 0.07333333333333333,
+   "modal_sigma_avg5": 0.05
+  },
+  "A3_t5_heavy": {
+   "R": 100,
+   "reject_single": 1.0,
+   "reject_avg5": 1.0,
+   "modal_sigma_avg5": 0.7
+  },
+  "A5_skewed": {
+   "R": 100,
+   "reject_single": 1.0,
+   "reject_avg5": 1.0,
+   "modal_sigma_avg5": 0.5
+  },
+  "A4_narrow_spike": {
+   "R": 100,
+   "reject_single": 0.46,
+   "reject_avg5": 0.73,
+   "modal_sigma_avg5": 0.2
+  }
+ }
+}

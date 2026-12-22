@@ -1,0 +1,60 @@
+{
+ "nll_orig": 4831.711763393748,
+ "nll_converged": 4829.44825583675,
+ "orig_total_centre_tail": [
+  0.015641820055239192,
+  0.0045200698262668985,
+  0.010675312225852997
+ ],
+ "converged_total_centre_tail": [
+  0.015882024302965356,
+  0.003980620824423978,
+  0.011296877722856265
+ ],
+ "p_orig": 0.004975124378109453,
+ "p_converged": 0.004975124378109453,
+ "pointwise_rej_orig": [
+  0.2,
+  0.3,
+  0.5,
+  0.7,
+  1.0,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "pointwise_rej_converged": [
+  0.2,
+  0.3,
+  0.5,
+  0.7,
+  1.0,
+  1.5,
+  2.0
+ ],
+ "last_col_orig_lo": 0.2,
+ "last_col_orig_hi": 3.0,
+ "last_col_converged_lo": 0.2,
+ "last_col_converged_hi": 2.0,
+ "pointwise_p_sigma3_orig": 0.01990049751243781,
+ "pointwise_p_sigma3_converged": 0.15422885572139303,
+ "max_diff_boot_vs_archived": 4.9934195667233894e-11,
+ "check_refit_boot200": {
+  "total_centre_tail": [
+   0.01592919190479925,
+   0.003982222781425156,
+   0.011342443367688986
+  ],
+  "p": 0.004975124378109453,
+  "pointwise_rej": [
+   0.2,
+   0.3,
+   0.5,
+   0.7,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "pointwise_p_sigma3": 0.14925373134328357
+ }
+}

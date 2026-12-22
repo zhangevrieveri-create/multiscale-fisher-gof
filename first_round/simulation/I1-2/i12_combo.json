@@ -1,0 +1,81 @@
+{
+ "sigmas": [
+  0.05,
+  0.1,
+  0.2,
+  0.3,
+  0.5,
+  0.7,
+  1.0,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "R": 200,
+ "B1": 400,
+ "B2": 400,
+ "by_n": {
+  "500": {
+   "A0_null": {
+    "power": {
+     "MS": 0.09,
+     "CC": 0.085,
+     "CCK": 0.07,
+     "KSD": 0.05,
+     "AD": 0.05
+    },
+    "modal_sigma_minp": 0.05
+   },
+   "A1_location_shift": {
+    "power": {
+     "MS": 0.995,
+     "CC": 0.99,
+     "CCK": 0.995,
+     "KSD": 1.0,
+     "AD": 1.0
+    },
+    "modal_sigma_minp": 1.0
+   },
+   "A2_bimodal": {
+    "power": {
+     "MS": 0.815,
+     "CC": 0.745,
+     "CCK": 0.98,
+     "KSD": 0.99,
+     "AD": 0.765
+    },
+    "modal_sigma_minp": 0.3
+   },
+   "A3_t5_heavy": {
+    "power": {
+     "MS": 0.545,
+     "CC": 0.52,
+     "CCK": 0.805,
+     "KSD": 0.85,
+     "AD": 0.575
+    },
+    "modal_sigma_minp": 0.7
+   },
+   "A4_narrow_spike": {
+    "power": {
+     "MS": 0.075,
+     "CC": 0.065,
+     "CCK": 0.1,
+     "KSD": 0.09,
+     "AD": 0.045
+    },
+    "modal_sigma_minp": 0.1
+   },
+   "A5_skewed": {
+    "power": {
+     "MS": 0.74,
+     "CC": 0.705,
+     "CCK": 0.985,
+     "KSD": 0.995,
+     "AD": 0.9
+    },
+    "modal_sigma_minp": 0.7
+   }
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "n": 2000,
+ "B": 600,
+ "M": 5,
+ "crit": {
+  "MS_avg5": 2.885764585300977,
+  "MS_single": 2.849697329212594,
+  "KSD": 0.0012629639978807732,
+  "AD": 2.4241742644946256
+ },
+ "alts": {
+  "A0_null": {
+   "R": 600,
+   "reject": {
+    "MS_avg5": 0.051666666666666666,
+    "MS_single": 0.04833333333333333,
+    "KSD": 0.05333333333333334,
+    "AD": 0.05333333333333334
+   },
+   "only_avg5": 17,
+   "only_ksd": 18,
+   "paired_p": 1.0
+  },
+  "A2_bimodal": {
+   "R": 200,
+   "reject": {
+    "MS_avg5": 1.0,
+    "MS_single": 1.0,
+    "KSD": 1.0,
+    "AD": 1.0
+   },
+   "only_avg5": 0,
+   "only_ksd": 0,
+   "paired_p": 1.0
+  },
+  "A3_t5_heavy": {
+   "R": 200,
+   "reject": {
+    "MS_avg5": 1.0,
+    "MS_single": 1.0,
+    "KSD": 1.0,
+    "AD": 1.0
+   },
+   "only_avg5": 0,
+   "only_ksd": 0,
+   "paired_p": 1.0
+  },
+  "A4_narrow_spike": {
+   "R": 200,
+   "reject": {
+    "MS_avg5": 0.595,
+    "MS_single": 0.33,
+    "KSD": 0.515,
+    "AD": 0.215
+   },
+   "only_avg5": 37,
+   "only_ksd": 21,
+   "paired_p": 0.047940324071666984
+  },
+  "A5_skewed": {
+   "R": 200,
+   "reject": {
+    "MS_avg5": 1.0,
+    "MS_single": 1.0,
+    "KSD": 1.0,
+    "AD": 1.0
+   },
+   "only_avg5": 0,
+   "only_ksd": 0,
+   "paired_p": 1.0
+  }
+ }
+}
