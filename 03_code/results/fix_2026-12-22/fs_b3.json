@@ -1,0 +1,163 @@
+{
+ "A2_bimodal": {
+  "truth": 0.03776776817203406,
+  "old_10_single_split": {
+   "n_reps": 10,
+   "mean": 0.0424903287512919,
+   "se": 0.0031878967303676274,
+   "median": 0.04269207689993458
+  },
+  "check_same_batch_single_split": {
+   "n_reps": 500,
+   "mean": 0.04360977883579038,
+   "se": 0.0003991857659262122,
+   "median": 0.043219825160149515,
+   "note": "500 , se"
+  },
+  "check_single_split_100_seed77": {
+   "n_reps": 100,
+   "mean": 0.04409967540727019,
+   "se": 0.0010298966140976423,
+   "median": 0.04262642385330356
+  },
+  "far_tail_recomputed_splits": 0,
+  "new": {
+   "n_reps": 100,
+   "mean": 0.0436097788357904,
+   "se": 0.0006870759184256534,
+   "median": 0.04304894234883412
+  },
+  "new_rel_truth": 0.1546824434302203,
+  "new_se_from_truth": 8.50271492143482,
+  "old_rel_truth": 0.12504208768032932,
+  "old_se_from_truth": 1.4814032506985357,
+  "neural_net_10reps": {
+   "n_reps": 10,
+   "mean": 0.029576638297207074,
+   "se": 0.003747023821163012,
+   "median": 0.03211523148710561,
+   "share_of_truth": 0.7831185089487951
+  },
+  "same_script_kde_plain_mean": 0.06836150241141173
+ },
+ "sec32_all_mom": {
+  "truth": 0.046517585912353304,
+  "old_10reps": {
+   "n_reps": 10,
+   "mean_over_truth": 0.48023026806024766,
+   "se_over_truth": 0.05517457444397594,
+   "median_over_truth": 0.502721027607238,
+   "share_above_half": 0.6
+  },
+  "current_5split_mean": {
+   "n_reps": 100,
+   "mean_over_truth": 0.7380339548516128,
+   "se_over_truth": 0.05639921251496843,
+   "median_over_truth": 0.6151469310506739,
+   "share_above_half": 0.69
+  },
+  "current_first_split": {
+   "n_reps": 100,
+   "mean_over_truth": 0.6334884440853746,
+   "se_over_truth": 0.11301198671340766,
+   "median_over_truth": 0.5915742822609339,
+   "share_above_half": 0.61
+  },
+  "auditor_single_split_270": {
+   "n_reps": 270,
+   "mean_over_truth": 0.6620283544882276,
+   "se_over_truth": 0.08289663379292506,
+   "median_over_truth": 0.48595512112788664,
+   "share_above_half": 0.4703703703703704
+  },
+  "merged_single_split": {
+   "n_reps": 370,
+   "mean_over_truth": 0.6543148651901594,
+   "se_over_truth": 0.06769163529655937,
+   "median_over_truth": 0.5044443513484825,
+   "share_above_half": 0.5081081081081081
+  },
+  "matched_sample_5split_mean": {
+   "n_samples": 100,
+   "all_mom": {
+    "mean_over_truth": 0.7380339548516128,
+    "median_over_truth": 0.6151469310506739,
+    "rmse_over_truth": 0.6192999716367145
+   },
+   "gpd_tail": {
+    "mean_over_truth": 0.8486634909285199,
+    "median_over_truth": 0.805904301488679,
+    "rmse_over_truth": 0.32181594932719454
+   },
+   "share_gpd_closer_to_truth": 0.77
+  }
+ },
+ "A3_t5_heavy": {
+  "truth": 0.046517585912353304,
+  "old_10_single_split": {
+   "n_reps": 10,
+   "mean": 0.03771022062867291,
+   "se": 0.00208303938947973,
+   "median": 0.040056726927261484
+  },
+  "check_same_batch_single_split": {
+   "n_reps": 500,
+   "mean": 0.0394777768499451,
+   "se": 0.0007372689115032161,
+   "median": 0.03611033854402421,
+   "note": "500 , se"
+  },
+  "check_single_split_100_seed77": {
+   "n_reps": 100,
+   "mean": 0.04258819689198083,
+   "se": 0.002057632203774621,
+   "median": 0.03880675557307867
+  },
+  "far_tail_recomputed_splits": 0,
+  "new": {
+   "n_reps": 100,
+   "mean": 0.03947777684994509,
+   "se": 0.0013278105865991853,
+   "median": 0.0374887225816347
+  },
+  "new_rel_truth": -0.1513365090714801,
+  "new_se_from_truth": -5.301817242200719,
+  "old_rel_truth": -0.1893341004469773,
+  "old_se_from_truth": -4.228131896190483,
+  "neural_net_10reps": {
+   "n_reps": 10,
+   "mean": 0.022417382874863147,
+   "se": 0.004540600189121098,
+   "median": 0.0290969938857892,
+   "share_of_truth": 0.48191200027235165
+  },
+  "same_script_kde_plain_mean": 0.49949915095386066
+ },
+ "A4_narrow_spike": {
+  "truth": 0.005706874890313535,
+  "old_10_single_split": {
+   "n_reps": 10,
+   "mean": 0.006523982509638301,
+   "se": 0.001432103821336803,
+   "median": 0.006061691913490324
+  },
+  "new": {
+   "n_reps": 1000,
+   "mean": 0.0066734221270657165,
+   "se": 9.404194825705254e-05,
+   "median": 0.006523239005928796
+  },
+  "new_rel_truth": 0.16936541545579242,
+  "new_se_from_truth": 10.277830847466479,
+  "old_rel_truth": 0.143179522072872,
+  "old_se_from_truth": 0.5705645129569124,
+  "neural_net_10reps": {
+   "n_reps": 10,
+   "mean": 0.0005073237613680015,
+   "se": 0.0002769669721533358,
+   "median": 0.00020624911431085233,
+   "share_of_truth": 0.08889694817545389
+  },
+  "same_script_kde_plain_mean": 0.07383805015154843
+ }
+}
